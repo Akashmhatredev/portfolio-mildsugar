@@ -1,0 +1,28 @@
+{
+  "name": "akash-portfolio",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "description": "Akash Mhatre, Senior Full Stack Developer: a soft, rounded, character-led portfolio in the style of mildsugardesign.jp.",
+  "scripts": {
+    "dev": "vite --port 5180",
+    "build": "vite build",
+    "preview": "vite preview --port 5181"
+  },
+  "dependencies": {
+    "@fontsource/caveat": "^5.3.0",
+    "@fontsource/line-seed-jp": "^5.3.2",
+    "@fontsource/righteous": "^5.3.0",
+    "gsap": "^3.15.0",
+    "three": "^0.187.0",
+    "vue": "^3.5.44",
+    "vue-router": "^5.4.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.10",
+    "vite": "^8.3.5"
+  },
+  "engines": {
+    "node": ">=20.19"
+  }
+}
